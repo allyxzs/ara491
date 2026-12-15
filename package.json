@@ -1,0 +1,17 @@
+{
+  "name": "ara491-receituario",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Receitas locais em JSON com escala de porções, conversão de medidas, lista de compras e timer de etapas. 100% local, em português.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "serve": "node src/main.ts serve",
+    "grafico": "node src/main.ts grafico",
+    "test": "node --test tests/*.test.ts"
+  },
+  "license": "MIT"
+}
