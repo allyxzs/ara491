@@ -1,0 +1,70 @@
+{
+  "id": "feijao-carioca",
+  "titulo": "Feijão carioca de panela",
+  "categoria": "Panela",
+  "porcoes": 8,
+  "ingredientes": [
+    {
+      "nome": "feijão carioca",
+      "quantidade": 500,
+      "unidade": "g",
+      "nota": "cru, escolhido"
+    },
+    {
+      "nome": "água",
+      "quantidade": 1.5,
+      "unidade": "l"
+    },
+    {
+      "nome": "alho",
+      "quantidade": 4,
+      "unidade": "dente",
+      "nota": "amassado"
+    },
+    {
+      "nome": "cebola",
+      "quantidade": 1,
+      "unidade": "unidade",
+      "nota": "picada"
+    },
+    {
+      "nome": "óleo",
+      "quantidade": 2,
+      "unidade": "colher_sopa"
+    },
+    {
+      "nome": "louro",
+      "quantidade": 2,
+      "unidade": "folha"
+    },
+    {
+      "nome": "sal",
+      "quantidade": 1,
+      "unidade": "colher_cha"
+    },
+    {
+      "nome": "cheiro-verde",
+      "quantidade": 0.5,
+      "unidade": "xicara",
+      "nota": "picado, no fim"
+    }
+  ],
+  "etapas": [
+    {
+      "texto": "Deixar o feijão de molho (trocar a água depois)",
+      "minutos": 480
+    },
+    {
+      "texto": "Cozinhar na pressão com o louro",
+      "minutos": 25
+    },
+    {
+      "texto": "Refogar alho e cebola no óleo e juntar ao feijão",
+      "minutos": 7
+    },
+    {
+      "texto": "Apurar o caldo amassando alguns grãos",
+      "minutos": 10
+    }
+  ]
+}

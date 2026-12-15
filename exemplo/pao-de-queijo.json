@@ -1,0 +1,60 @@
+{
+  "id": "pao-de-queijo",
+  "titulo": "Pão de queijo mineiro",
+  "categoria": "Mineira",
+  "porcoes": 20,
+  "ingredientes": [
+    {
+      "nome": "polvilho azedo",
+      "quantidade": 500,
+      "unidade": "g"
+    },
+    {
+      "nome": "leite",
+      "quantidade": 1,
+      "unidade": "xicara"
+    },
+    {
+      "nome": "óleo",
+      "quantidade": 0.5,
+      "unidade": "xicara"
+    },
+    {
+      "nome": "ovos",
+      "quantidade": 2,
+      "unidade": "unidade"
+    },
+    {
+      "nome": "queijo minas curado ralado",
+      "quantidade": 300,
+      "unidade": "g"
+    },
+    {
+      "nome": "sal",
+      "quantidade": 1,
+      "unidade": "colher_cha"
+    }
+  ],
+  "etapas": [
+    {
+      "texto": "Ferver leite, óleo e sal",
+      "minutos": 5
+    },
+    {
+      "texto": "Escaldar o polvilho e esperar amornar",
+      "minutos": 10
+    },
+    {
+      "texto": "Sovar com ovos e queijo até desgrudar da tigela",
+      "minutos": 8
+    },
+    {
+      "texto": "Modelar bolinhas com a mão untada",
+      "minutos": 12
+    },
+    {
+      "texto": "Assar a 200 °C até dourar por baixo",
+      "minutos": 25
+    }
+  ]
+}

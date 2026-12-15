@@ -1,0 +1,85 @@
+{
+  "id": "bolo-de-cenoura",
+  "titulo": "Bolo de cenoura com cobertura",
+  "categoria": "Doces",
+  "porcoes": 12,
+  "ingredientes": [
+    {
+      "nome": "cenoura",
+      "quantidade": 3,
+      "unidade": "unidade",
+      "nota": "médias, sem casca"
+    },
+    {
+      "nome": "ovos",
+      "quantidade": 4,
+      "unidade": "unidade"
+    },
+    {
+      "nome": "óleo",
+      "quantidade": 1,
+      "unidade": "xicara"
+    },
+    {
+      "nome": "açúcar",
+      "quantidade": 2,
+      "unidade": "xicara"
+    },
+    {
+      "nome": "farinha de trigo",
+      "quantidade": 2.5,
+      "unidade": "xicara",
+      "nota": "peneirada"
+    },
+    {
+      "nome": "fermento em pó",
+      "quantidade": 1,
+      "unidade": "colher_sopa"
+    },
+    {
+      "nome": "chocolate em pó",
+      "quantidade": 0.5,
+      "unidade": "xicara",
+      "nota": "para a cobertura"
+    },
+    {
+      "nome": "manteiga",
+      "quantidade": 2,
+      "unidade": "colher_sopa",
+      "nota": "para a cobertura"
+    },
+    {
+      "nome": "leite",
+      "quantidade": 0.5,
+      "unidade": "xicara",
+      "nota": "para a cobertura"
+    },
+    {
+      "nome": "sal",
+      "quantidade": 1,
+      "unidade": "pitada"
+    }
+  ],
+  "etapas": [
+    {
+      "texto": "Bater cenoura, ovos, óleo e açúcar no liquidificador",
+      "minutos": 10
+    },
+    {
+      "texto": "Misturar a farinha e o fermento à mão, sem bater",
+      "minutos": 5
+    },
+    {
+      "texto": "Assar em forma untada a 180 °C",
+      "minutos": 40
+    },
+    {
+      "texto": "Ferver a cobertura até engrossar e despejar quente",
+      "minutos": 8
+    },
+    {
+      "texto": "Esfriar antes de cortar (se aguentar)",
+      "minutos": 15
+    }
+  ]
+}
